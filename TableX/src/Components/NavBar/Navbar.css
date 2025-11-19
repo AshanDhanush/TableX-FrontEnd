@@ -1,0 +1,5 @@
+.navbar-main {
+  background-color: #fff;
+  height: 60px; /* decrease or increase as needed */
+  transition: all 0.3s ease; /* smooth resize */
+}
